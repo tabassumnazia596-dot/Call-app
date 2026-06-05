@@ -1,0 +1,6 @@
+{
+  "name": "Voice Call",
+  "description": "A real-time WebRTC Voice Calling application with room-based audio connections.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
